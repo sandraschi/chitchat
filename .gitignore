@@ -34,3 +34,7 @@ mcpb/src/
 # Playwright test artifacts (regenerable browser logs/screenshots)
 .playwright-mcp/
 
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
